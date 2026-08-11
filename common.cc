@@ -10,8 +10,6 @@
 #include <vector>
 
 namespace traffic_prng {
-// Taken from
-// https://github.com/Practical-Scientific-and-HPC-Computing/Traffic_EduHPC-23/blob/main/Code/traffic.cpp
 // Global pseudo random number generator based off of C++'s minstd_rand
 PRNG* engine;
 std::uniform_real_distribution<float>* uniformr;  ///< uniform real distribution
@@ -120,6 +118,7 @@ void executeSimulation(Params, std::vector<Car>);
 
 int main() {
   try {
+    // performance optimisations
     std::ios_base::sync_with_stdio(false);
     std::cin.tie(NULL);
     std::cout.tie(NULL);
